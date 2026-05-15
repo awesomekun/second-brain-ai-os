@@ -42,6 +42,8 @@ second-brain-ai-os/
   README.zh-CN.md
   docs/
     architecture.md
+    setup.md
+    setup.zh-CN.md
     security.md
     publication-checklist.md
     openclaw-orchestration.md
@@ -71,6 +73,8 @@ second-brain-ai-os/
       fake-whoop-summary.json
       fake-trading-log.csv
       fake-daily-note.md
+  scripts/
+    bootstrap.sh
   .env.example
   .gitignore
   LICENSE
@@ -78,11 +82,21 @@ second-brain-ai-os/
 
 ## 快速开始
 
-1. Fork 或复制这个仓库。
-2. 把 `templates/` 里的模板复制到你的私有 Second Brain。
+运行本地初始化：
+
+```bash
+git clone https://github.com/awesomekun/second-brain-ai-os.git && cd second-brain-ai-os && ./scripts/bootstrap.sh
+```
+
+然后：
+
+1. 编辑 `.env`，填入你的私有路径和 credentials。
+2. 把 `templates/` 里的模板复制或改造成你的私有 Second Brain 结构。
 3. 根据自己的工具修改 `agents/` 里的 agent 指令。
 4. 先从 `workflows/morning-briefing.md` 开始跑每日 briefing。
 5. 真实私人数据不要放进这个公开仓库。
+
+完整说明见 [中文 Setup Guide](./docs/setup.zh-CN.md)。
 
 ## 第一版建议先跑什么
 

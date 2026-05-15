@@ -8,6 +8,7 @@
 *.pfx
 
 # Private vaults and exports
+local/
 private/
 vault/
 real-data/

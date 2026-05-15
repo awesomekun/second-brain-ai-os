@@ -76,6 +76,8 @@ second-brain-ai-os/
   README.zh-CN.md
   docs/
     architecture.md
+    setup.md
+    setup.zh-CN.md
     security.md
     publication-checklist.md
     openclaw-orchestration.md
@@ -105,6 +107,8 @@ second-brain-ai-os/
       fake-whoop-summary.json
       fake-trading-log.csv
       fake-daily-note.md
+  scripts/
+    bootstrap.sh
   .env.example
   .gitignore
   LICENSE
@@ -112,11 +116,21 @@ second-brain-ai-os/
 
 ## Quick Start
 
-1. Fork or copy this repository.
-2. Copy the files in `templates/` into your private second brain.
+Run the local bootstrap:
+
+```bash
+git clone https://github.com/awesomekun/second-brain-ai-os.git && cd second-brain-ai-os && ./scripts/bootstrap.sh
+```
+
+Then:
+
+1. Edit `.env` with your private local paths and credentials.
+2. Copy or adapt the files in `templates/` into your private second brain.
 3. Edit the agent instructions in `agents/` to match your tools.
 4. Use `workflows/morning-briefing.md` as your first automated workflow.
 5. Keep your real private data outside this public repository.
+
+See the full [Setup Guide](./docs/setup.md).
 
 ## Suggested First Workflow
 
