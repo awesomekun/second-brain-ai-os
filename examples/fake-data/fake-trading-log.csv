@@ -1,0 +1,3 @@
+date,symbol,mode,setup,thesis,invalidation,risk,result,review
+2026-01-15,MOCK,paper,breakout,price reclaimed mock resistance,close below mock support,0.25R,+0.50R,followed plan
+2026-01-16,DEMO,paper,pullback,trend remained intact,break below mock moving average,0.25R,-0.25R,invalidation worked

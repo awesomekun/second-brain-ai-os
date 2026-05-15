@@ -1,0 +1,10 @@
+{
+  "date": "2026-01-15",
+  "sleep_performance": 91,
+  "recovery_score": 82,
+  "strain": 12.4,
+  "resting_heart_rate": 48,
+  "hrv": 72,
+  "stress_minutes": 38,
+  "notes": "Mock data for documentation only."
+}
