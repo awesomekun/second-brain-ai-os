@@ -1,5 +1,7 @@
 # Second Brain AI OS
 
+![Second Brain AI OS cover](./assets/cover.png)
+
 A public-safe template for building a personal AI operating system around a second brain, coding agents, local automation, health data, and trading research.
 
 This repository is not a backup of a real second brain. It is a reusable framework: markdown templates, agent instructions, workflow specs, mock data, and safety rules that you can fork and adapt.
